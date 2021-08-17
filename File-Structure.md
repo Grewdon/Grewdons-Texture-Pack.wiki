@@ -1,1 +1,3 @@
-<text goes here>
+* assets
+  - minecraft
+    - textures
