@@ -9,5 +9,5 @@
     - shaders
     - sounds
     - textures
-- pack.mcmeta
-- pack.png
+- `pack.mcmeta`
+- `pack.png`
