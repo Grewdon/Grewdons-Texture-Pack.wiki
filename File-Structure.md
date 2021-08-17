@@ -6,8 +6,8 @@
     - [models](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/models)
     - [optifine](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/wiki/Optifine-File-Structure)
     - [particles](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/particles)
-    - shaders
-    - sounds
-    - textures
+    - [shaders](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/shaders)
+    - [sounds](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/sounds)
+    - [textures](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/textures)
 - [`pack.mcmeta`](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/blob/main/File%20Structure/pack.mcmeta)
-- `pack.png`
+- [`pack.png`](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/blob/main/File%20Structure/pack.png)
