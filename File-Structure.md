@@ -9,3 +9,4 @@
     - shaders
     - sounds
     - textures
+- pack.mcmeta
