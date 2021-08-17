@@ -4,6 +4,7 @@
     - environment
     - lang
     - models
+    - [optifine](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/wiki/Optifine-File-Structure)
     - particles
     - shaders
     - sounds
