@@ -1,11 +1,11 @@
 - [assets](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets)
   - [minecraft](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft)
-    - blockstates
-    - environment
-    - lang
-    - models
+    - [blockstates](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/blockstates)
+    - [environment](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/environment)
+    - [lang](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/lang)
+    - [models](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/models)
     - [optifine](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/wiki/Optifine-File-Structure)
-    - particles
+    - [particles](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets/minecraft/particles)
     - shaders
     - sounds
     - textures
