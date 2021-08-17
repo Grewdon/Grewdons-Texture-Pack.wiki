@@ -9,5 +9,5 @@
     - shaders
     - sounds
     - textures
-- [pack.mcmeta](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/blob/main/File%20Structure/pack.mcmeta)
-- pack.png
+- [`pack.mcmeta`](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/blob/main/File%20Structure/pack.mcmeta)
+- `pack.png`
