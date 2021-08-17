@@ -1,3 +1,10 @@
 * assets
   - minecraft
+    - blockstates
+    - environment
+    - lang
+    - models
+    - particles
+    - shaders
+    - sounds
     - textures
