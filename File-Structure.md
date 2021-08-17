@@ -10,3 +10,4 @@
     - sounds
     - textures
 - pack.mcmeta
+- pack.png
