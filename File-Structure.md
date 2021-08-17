@@ -1,4 +1,4 @@
-- assets
+- [assets](https://github.com/GrewdonGaming21/Grewdons-Texture-Pack/tree/main/File%20Structure/assets)
   - minecraft
     - blockstates
     - environment
